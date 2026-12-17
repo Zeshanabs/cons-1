@@ -1,0 +1,105 @@
+{
+  "_note": "Gallery photos (masonry + lightbox). category drives the filter buttons. Replace with your own project photos.",
+  "items": [
+    {
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=70",
+      "category": "Homes",
+      "caption": "Poolside villa, DHA Phase 2"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Open living room with garden view"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=70",
+      "category": "Construction",
+      "caption": "Column steel being tied on site"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=70",
+      "category": "Homes",
+      "caption": "Modern villa with terrace pool"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Lounge with warm timber accents"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=70",
+      "category": "Construction",
+      "caption": "Site inspection at foundation stage"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1600&q=70",
+      "category": "Homes",
+      "caption": "Family residence at dusk"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Master bedroom suite"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1473042904451-00171c69419d?auto=format&fit=crop&w=1600&q=70",
+      "category": "Public Works",
+      "caption": "Road works and street lighting"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=70",
+      "category": "Homes",
+      "caption": "Timber-clad contemporary façade"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Bright, double-height living space"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1600&q=70",
+      "category": "Construction",
+      "caption": "Carpentry and shuttering work"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=70",
+      "category": "Homes",
+      "caption": "Contemporary home with pool"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Floating staircase and glazing"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=1600&q=70",
+      "category": "Public Works",
+      "caption": "Earthworks for access road"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=70",
+      "category": "Homes",
+      "caption": "Gabled house with evening lighting"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Sitting room with gallery wall"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1600&q=70",
+      "category": "Construction",
+      "caption": "Multi-storey frame under construction"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=1600&q=70",
+      "category": "Public Works",
+      "caption": "Completed institutional block"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1600&q=70",
+      "category": "Interiors",
+      "caption": "Minimal bedroom with garden doors"
+    }
+  ]
+}

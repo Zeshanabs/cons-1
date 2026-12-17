@@ -1,0 +1,10 @@
+{
+  "_note": "SAMPLE testimonials: replace with real client quotes (with their permission).",
+  "sample": true,
+  "items": [
+    { "quote": "They found us a 1 Kanal home in DHA-2 within three weeks and handled every page of the transfer. We never felt rushed or misled.", "name": "Sample Client", "role": "Home buyer, DHA Phase 2" },
+    { "quote": "Our grey structure was finished two weeks ahead of schedule and the site was the cleanest I have seen. The weekly photo reports were a relief while we were abroad.", "name": "Sample Client", "role": "Overseas Pakistani, Gulberg Residencia" },
+    { "quote": "A disciplined contractor: documentation in order, specifications followed and the work handed over on the date in the contract.", "name": "Sample Reference", "role": "Public-sector department" },
+    { "quote": "Straight answers on pricing and a fair valuation. They sold our plot at the price they promised, not the price we hoped for, and that honesty is why we came back.", "name": "Sample Client", "role": "Seller, Bahria Enclave" }
+  ]
+}

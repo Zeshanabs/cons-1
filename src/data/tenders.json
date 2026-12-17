@@ -1,0 +1,28 @@
+{
+  "_note": "SAMPLE public-sector works for layout only: replace with the real list of contracts. status must be one of: Ongoing | Completed | Bid Submitted.",
+  "sample": true,
+  "registration": [
+    { "label": "SECP Corporate Unique Identification No. (CUIN)", "value": "0369729" },
+    { "label": "National Tax Number (NTN)", "value": "K740698" },
+    { "label": "Company Type", "value": "Single Member Company (SMC-Private) Limited" },
+    { "label": "PEC Registration", "value": "Category / No. to be added*" },
+    { "label": "Sales Tax / PRA / KPRA", "value": "To be added*" },
+    { "label": "Registered Office", "value": "J Block, Gulberg Residencia, Islamabad" }
+  ],
+  "items": [
+    { "project": "Rehabilitation of Link Road & Drainage, Zone V", "department": "Capital Development Authority (Sample)", "location": "Islamabad", "year": "2025", "value": "PKR 4.2 Cr*", "status": "Ongoing", "image": "https://images.unsplash.com/photo-1473042904451-00171c69419d?auto=format&fit=crop&w=1600&q=70" },
+    { "project": "Construction of Boundary Wall & Guard Rooms", "department": "Federal Government Educational Institution (Sample)", "location": "Rawalpindi", "year": "2024", "value": "PKR 1.8 Cr*", "status": "Completed", "image": "https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=1600&q=70" },
+    { "project": "Earthwork & Sub-base for Sector Access Road", "department": "Housing Authority (Sample)", "location": "Islamabad", "year": "2025", "value": "PKR 6.5 Cr*", "status": "Bid Submitted", "image": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=1600&q=70" },
+    { "project": "Renovation of Office Block & Washrooms", "department": "Federal Ministry Directorate (Sample)", "location": "Islamabad", "year": "2024", "value": "PKR 95 Lac*", "status": "Completed", "image": "https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1600&q=70" },
+    { "project": "Construction of Community Health Unit", "department": "District Health Authority (Sample)", "location": "Attock", "year": "2025", "value": "PKR 3.1 Cr*", "status": "Ongoing", "image": "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=70" },
+    { "project": "Street Lighting & Pavement Works", "department": "Cantonment Board (Sample)", "location": "Rawalpindi", "year": "2025", "value": "PKR 2.4 Cr*", "status": "Bid Submitted", "image": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1600&q=70" },
+    { "project": "Water Supply Line Replacement", "department": "Municipal Corporation (Sample)", "location": "Islamabad", "year": "2023", "value": "PKR 1.2 Cr*", "status": "Completed", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=70" }
+  ],
+  "capabilities": [
+    "Buildings: schools, health units, offices and residential blocks",
+    "Roads, pavements, drainage and allied civil works",
+    "Rehabilitation, renovation and maintenance contracts",
+    "Water supply, sewerage and external development",
+    "Boundary walls, security works and landscaping"
+  ]
+}

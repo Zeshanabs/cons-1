@@ -1,0 +1,67 @@
+{
+  "_note": "SAMPLE blog posts. body is a list of paragraphs.",
+  "sample": true,
+  "items": [
+    {
+      "slug": "buying-in-dha-2-checklist",
+      "title": "Buying in DHA Phase 2: A Practical Checklist",
+      "date": "2025-11-18",
+      "category": "Buying Guide",
+      "excerpt": "From verifying the allotment letter to clearing society dues, here is the sequence we follow on every DHA transaction.",
+      "body": [
+        "Buying a home in DHA Phase 2 is straightforward when the paperwork is done in the right order. The single most common problem we see is a buyer paying a token before confirming the file status with the society.",
+        "Start by requesting a copy of the allotment or transfer letter and confirm it with the DHA transfer branch. Ask for the latest dues statement and confirm there are no pending utility or maintenance charges.",
+        "Agree the payment schedule in writing. A sensible structure is a token at booking, a larger tranche at the agreement to sell, and the balance at transfer, with possession on the same day.",
+        "Finally, inspect the property with someone who understands construction. Damp, cracked slabs and poor electrical work are expensive to fix later, and they belong in the price conversation now.",
+        "This article is SAMPLE content. Replace it in src/data/posts.json."
+      ],
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&q=70",
+      "readTime": "3 min read"
+    },
+    {
+      "slug": "grey-structure-vs-turnkey",
+      "title": "Grey Structure or Turnkey: Which Contract Is Right for You?",
+      "date": "2025-10-02",
+      "category": "Construction",
+      "excerpt": "The two most common construction contracts in Islamabad compared on cost control, time and peace of mind.",
+      "body": [
+        "A grey structure contract covers the skeleton of the house: foundation, frame, brickwork, plaster and roof. The owner then manages finishing separately.",
+        "A turnkey contract covers everything until handover. It costs more per square foot on paper, but removes the coordination burden and the risk of finishing trades blaming each other.",
+        "If you live nearby, have time and enjoy choosing finishes, grey structure can save money. If you are overseas or busy, turnkey with a clear finishing schedule usually costs less in the end.",
+        "This article is SAMPLE content. Replace it in src/data/posts.json."
+      ],
+      "image": "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=70",
+      "readTime": "3 min read"
+    },
+    {
+      "slug": "how-public-tenders-work",
+      "title": "How Public-Sector Tenders Work in Pakistan",
+      "date": "2025-08-21",
+      "category": "Contracting",
+      "excerpt": "A plain-language look at PPRA rules, bid security and why documentation discipline wins contracts.",
+      "body": [
+        "Government works in Pakistan are procured under PPRA rules (or the provincial equivalent). Tenders are advertised publicly with a bidding document that sets eligibility, specifications and evaluation criteria.",
+        "Most tenders require bid security, valid registrations such as PEC, NTN and sales tax, and evidence of similar completed works. Missing a single document can disqualify an otherwise competitive bid.",
+        "We treat every bid as a project in its own right: site visit, quantity check, rate analysis and a compliance checklist before submission.",
+        "This article is SAMPLE content. Replace it in src/data/posts.json."
+      ],
+      "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=70",
+      "readTime": "3 min read"
+    },
+    {
+      "slug": "islamabad-investment-outlook",
+      "title": "Where Islamabad Property Is Heading",
+      "date": "2025-07-09",
+      "category": "Investment",
+      "excerpt": "Infrastructure, possession status and rental demand: the three signals we watch before recommending an area.",
+      "body": [
+        "Price growth in Islamabad has followed infrastructure: new road links, possession being handed over and utilities arriving on the ground.",
+        "We look at three signals: whether possession is available, whether people are actually living in the area, and how quickly rentals are taken up.",
+        "Areas that score well on all three tend to hold value through market cycles. Areas that rely only on future promises are better treated as long-term holds.",
+        "This article is SAMPLE content and not financial advice. Replace it in src/data/posts.json."
+      ],
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=70",
+      "readTime": "3 min read"
+    }
+  ]
+}

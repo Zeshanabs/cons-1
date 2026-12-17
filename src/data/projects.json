@@ -1,0 +1,26 @@
+{
+  "_note": "Construction projects for the homepage showcase slider and the Construction page. status: Completed | Ongoing. 'sample': true items are placeholders.",
+  "sample": true,
+  "services": [
+    { "key": "grey", "title": "Grey Structure", "text": "Foundations, RCC frame, brickwork, plaster and roof slab, built to approved drawings with tested materials and daily supervision.", "points": ["Soil test & layout", "Steel & concrete testing", "Weekly progress photos"], "image": "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=70" },
+    { "key": "turnkey", "title": "Turnkey Homes", "text": "One contract from drawings to keys: structure, electrical, plumbing, woodwork, finishes and landscaping, at a fixed specification.", "points": ["Architectural & structural design", "Finishing schedule you approve", "12-month defect support"], "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=70" },
+    { "key": "renovation", "title": "Renovation", "text": "Kitchens, bathrooms, façades and full remodels of lived-in homes, phased so the family can keep living around the work.", "points": ["Condition survey", "Phased, dust-controlled work", "Modern MEP upgrades"], "image": "https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1600&q=70" },
+    { "key": "commercial", "title": "Commercial", "text": "Plazas, offices and showrooms with the structural, fire-safety and MEP coordination larger buildings demand.", "points": ["Multi-storey RCC", "Façade & glazing", "Authority approvals support"], "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=70" }
+  ],
+  "process": [
+    { "no": "01", "title": "Consultation", "text": "We visit the plot, understand your brief and budget, and confirm what the bylaws allow." },
+    { "no": "02", "title": "Design & Estimate", "text": "Architectural drawings, structure and a line-by-line BOQ, so you know the cost before work starts." },
+    { "no": "03", "title": "Approvals & Mobilisation", "text": "Map approval support, contract signing, site setup and a clear schedule." },
+    { "no": "04", "title": "Build & Report", "text": "Supervised construction with weekly photo reports and stage-wise payments." },
+    { "no": "05", "title": "Handover", "text": "Snag list, final finishes and keys, followed by a year of defect support." }
+  ],
+  "items": [
+    { "title": "The Ivory Residence", "location": "DHA Phase 2, Islamabad", "type": "Turnkey · 1 Kanal", "status": "Completed", "progress": 100, "year": "2024", "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Cedar Court Villa", "location": "Gulberg Residencia, Islamabad", "type": "Turnkey · 10 Marla", "status": "Completed", "progress": 100, "year": "2024", "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Bronze Crest Homes", "location": "Bahria Enclave, Islamabad", "type": "Grey Structure · 2 Units", "status": "Ongoing", "progress": 65, "year": "2025", "image": "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Meridian Plaza", "location": "B-17, Islamabad", "type": "Commercial · G+4", "status": "Ongoing", "progress": 40, "year": "2025", "image": "https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Skyline Modern", "location": "DHA Phase 5, Islamabad", "type": "Turnkey · 1 Kanal", "status": "Completed", "progress": 100, "year": "2023", "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Garden Terrace Remodel", "location": "G-13, Islamabad", "type": "Renovation", "status": "Completed", "progress": 100, "year": "2023", "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Northfield Residences", "location": "Park View City, Islamabad", "type": "Grey Structure · 8 Marla", "status": "Ongoing", "progress": 25, "year": "2025", "image": "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1600&q=70" }
+  ]
+}

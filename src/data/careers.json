@@ -1,0 +1,9 @@
+{
+  "_note": "SAMPLE job openings: replace or empty the list.",
+  "sample": true,
+  "items": [
+    { "title": "Property Consultant", "department": "Real Estate", "type": "Full-time", "location": "DHA-2 Office", "text": "Advise buyers and sellers, manage listings and accompany clients on site visits. Two years of Islamabad market experience preferred." },
+    { "title": "Site Engineer (Civil)", "department": "Construction", "type": "Full-time", "location": "Islamabad sites", "text": "Supervise residential construction, maintain daily logs and quality checks. B.Sc Civil Engineering with PEC registration." },
+    { "title": "Tender & Estimation Officer", "department": "Govt. Contracting", "type": "Full-time", "location": "Gulberg Office", "text": "Prepare BOQs, rate analyses and bid documents in line with PPRA rules." }
+  ]
+}

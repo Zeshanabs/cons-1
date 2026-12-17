@@ -1,0 +1,267 @@
+/* Global styles. Brand colours/fonts are defined in tailwind.config.js. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-navy font-sans text-ivory;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-normal;
+    letter-spacing: 0.02em;
+    line-height: 1.12;
+  }
+  ::selection {
+    background: #aa784e;
+    color: #f6f1e7;
+  }
+  :focus-visible {
+    outline: 2px solid #c99a6b;
+    outline-offset: 3px;
+  }
+  img {
+    @apply max-w-full;
+  }
+  /* Urdu toggle: translated strings use Nastaliq. */
+  .lang-ur .ur-able {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    line-height: 2.1;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12;
+  }
+  /* Uppercase letter-spaced label (0.3em). */
+  .label {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-label;
+  }
+  .eyebrow {
+    @apply label flex items-center gap-4 text-bronze-light;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply block h-px w-12 bg-bronze;
+  }
+  .hairline {
+    @apply h-px w-full bg-bronze/40;
+  }
+
+  /* ── Buttons: fill-sweep hover (the ::before layer sweeps across). ── */
+  .btn {
+    @apply relative inline-flex select-none items-center justify-center gap-3 overflow-hidden px-8 py-4 text-[11px] font-semibold uppercase tracking-label transition-colors duration-500;
+    isolation: isolate;
+  }
+  .btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform 0.7s cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  .btn:hover::before,
+  .btn:focus-visible::before {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+  .btn .btn-arrow {
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .btn:hover .btn-arrow {
+    transform: translateX(6px);
+  }
+  .btn-solid {
+    @apply bg-bronze text-ivory;
+  }
+  .btn-solid::before {
+    @apply bg-ivory;
+  }
+  .btn-solid:hover {
+    @apply text-navy;
+  }
+  .btn-outline {
+    @apply border border-bronze text-ivory;
+  }
+  .btn-outline::before {
+    @apply bg-bronze;
+  }
+  .btn-outline-dark {
+    @apply border border-bronze text-navy;
+  }
+  .btn-outline-dark::before {
+    @apply bg-navy;
+  }
+  .btn-outline-dark:hover {
+    @apply text-ivory;
+  }
+  .btn-navy {
+    @apply bg-navy text-ivory;
+  }
+  .btn-navy::before {
+    @apply bg-bronze;
+  }
+
+  /* Text link with a bronze underline that draws on hover. */
+  .link-line {
+    @apply relative inline-flex items-center gap-2;
+  }
+  .link-line::after {
+    content: '';
+    @apply absolute -bottom-1 left-0 h-px w-full bg-bronze;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+  }
+  .link-line:hover::after,
+  .link-line:focus-visible::after,
+  .link-line[aria-current='page']::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  /* Cards lift with a soft bronze glow. */
+  .card-lift {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .card-lift:hover,
+  .card-lift:focus-within {
+    transform: translateY(-8px);
+    @apply shadow-glow;
+  }
+
+  /* Form fields */
+  .field {
+    @apply w-full border-0 border-b border-navy/25 bg-transparent px-0 py-3 text-[14px] text-navy placeholder:text-navy/45 focus:border-bronze focus:outline-none focus:ring-0;
+  }
+  .field-dark {
+    @apply w-full border-0 border-b border-ivory/20 bg-transparent px-0 py-3 text-[14px] text-ivory placeholder:text-ivory/40 focus:border-bronze focus:outline-none;
+  }
+  select.field,
+  select.field-dark {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23AA784E' stroke-width='1.4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 2px center;
+    padding-right: 20px;
+    cursor: pointer;
+  }
+  select.field-dark option {
+    @apply bg-navy text-ivory;
+  }
+
+  .split-line {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 0.06em;
+    margin-bottom: -0.06em;
+  }
+  .split-inner {
+    display: block;
+    will-change: transform;
+  }
+
+  /* Faint architectural grid used on navy sections. */
+  .arch-grid {
+    background-image: linear-gradient(to right, rgba(201, 154, 107, 0.06) 1px, transparent 1px);
+    background-size: calc(100% / 6) 100%;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .status-pill {
+    @apply inline-flex items-center gap-2 whitespace-nowrap border px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em];
+  }
+  .status-pill::before {
+    content: '';
+    @apply h-1.5 w-1.5 rounded-full bg-current;
+  }
+}
+
+/* Swiper theming */
+.swiper-pagination-progressbar.kv-progress {
+  background: rgba(246, 241, 231, 0.15) !important;
+  height: 2px !important;
+  top: auto !important;
+  bottom: 0 !important;
+  position: relative !important;
+}
+.swiper-pagination-progressbar.kv-progress .swiper-pagination-progressbar-fill {
+  background: #aa784e !important;
+}
+.thumbs-swiper .swiper-slide {
+  opacity: 0.45;
+  transition: opacity 0.4s;
+  cursor: pointer;
+}
+.thumbs-swiper .swiper-slide-thumb-active {
+  opacity: 1;
+  outline: 1px solid #aa784e;
+  outline-offset: -1px;
+}
+
+/* Map iframes tinted to sit inside the navy palette */
+.map-tint {
+  filter: grayscale(1) contrast(1.05) sepia(0.25);
+}
+
+/* Reduced motion: switch off decorative CSS motion too. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes kvFillY {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+@keyframes kvFillX {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* Testimonial bullets */
+.kv-dot {
+  width: 28px;
+  height: 14px;
+  position: relative;
+  cursor: pointer;
+}
+.kv-dot::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(246, 241, 231, 0.3);
+  transition: background 0.4s, transform 0.4s;
+}
+.kv-dot-active::after {
+  background: #aa784e;
+  transform: scaleY(2);
+}

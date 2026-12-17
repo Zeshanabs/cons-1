@@ -1,0 +1,73 @@
+{
+  "_note": "Company-wide details. Edit here and the header top bar, footer, contact page and schema-driven bits update. Leadership portraits are intentionally initials until official photos are supplied.",
+  "name": "Kharal's Ventures",
+  "legalName": "Kharal's Ventures (SMC-Private) Limited",
+  "phone": "0334-2222661",
+  "phoneIntl": "+923342222661",
+  "whatsapp": "923342222661",
+  "email": "info@kharalsventures.com",
+  "secp": "0369729",
+  "ntn": "K740698",
+  "tagline": ["Innovation", "Growth", "Community", "Impact"],
+  "values": [
+    { "title": "Trust", "text": "Clear paperwork, verified titles and honest advice at every step of a transaction." },
+    { "title": "Premium Quality", "text": "Specified materials, supervised workmanship and finishes that age gracefully." },
+    { "title": "Progress", "text": "Modern methods, realistic schedules and projects delivered as promised." },
+    { "title": "Relationships", "text": "Most of our clients come to us through people we have already served." }
+  ],
+  "offices": [
+    {
+      "name": "Head Office: Gulberg",
+      "address": "J Block, Gulberg Residencia, Islamabad",
+      "mapQuery": "Gulberg Residencia J Block Islamabad"
+    },
+    {
+      "name": "DHA-2 Office",
+      "address": "Main GT Road, near Fresco Sweet, DHA-2, Islamabad",
+      "mapQuery": "Fresco Sweets GT Road DHA Phase 2 Islamabad"
+    }
+  ],
+  "hours": "Mon – Sat · 10:00 – 19:00",
+  "leadership": [
+    {
+      "name": "Rai Mehtab Hussain Kharal",
+      "role": "Chief Executive Officer",
+      "initials": "RK",
+      "bio": "Rai Mehtab Hussain Kharal founded Kharal's Ventures to bring the discipline of a contractor and the care of a family advisor to Islamabad's property market. He leads the company's investment, real estate and public-sector work.",
+      "image": ""
+    },
+    {
+      "name": "Bilal Pervaiz Chatta",
+      "role": "Director",
+      "initials": "BC",
+      "bio": "Bilal Pervaiz Chatta oversees operations across construction and contracting, from site supervision and procurement to quality control and client handover.",
+      "image": ""
+    }
+  ],
+  "ceoQuote": "A home is the largest promise most families will ever make. Our work is to make sure that promise is kept: on paper, on site and for years after the keys change hands.",
+  "socials": [
+    { "name": "Facebook", "url": "https://www.facebook.com/" },
+    { "name": "Instagram", "url": "https://www.instagram.com/" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/" },
+    { "name": "YouTube", "url": "https://www.youtube.com/" }
+  ],
+  "locations": ["DHA Phase 2", "Gulberg Residencia", "Bahria Enclave", "B-17 (Multi Gardens)", "Bahria Town Phase 8", "DHA Phase 5", "G-13", "Park View City", "Top City-1"],
+  "propertyTypes": ["House", "Plot", "Apartment", "Commercial", "Farmhouse"],
+  "sizes": ["5 Marla", "8 Marla", "10 Marla", "1 Kanal", "2 Kanal", "4 Kanal +"],
+  "budgets": ["Up to 1 Crore", "1 – 3 Crore", "3 – 6 Crore", "6 Crore +"],
+  "rentBudgets": ["Up to 1.5 Lac / month", "1.5 – 3 Lac / month", "3 Lac + / month"],
+  "images": {
+    "aboutTeaser": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=70",
+    "aboutHero": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=70",
+    "aboutStory": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=70",
+    "propertiesHero": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1600&q=70",
+    "constructionHero": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=70",
+    "constructionProcess": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=70",
+    "govtHero": "https://images.unsplash.com/photo-1473042904451-00171c69419d?auto=format&fit=crop&w=1600&q=70",
+    "galleryHero": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70",
+    "blogHero": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&q=70",
+    "contactHero": "https://images.unsplash.com/photo-1416331108676-a22ccb276e35?auto=format&fit=crop&w=1600&q=70",
+    "careersHero": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=70",
+    "ctaBand": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=70"
+  }
+}

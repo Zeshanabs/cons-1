@@ -1,0 +1,9 @@
+{
+  "_note": "The four divisions shown on the homepage strip and in the footer.",
+  "items": [
+    { "no": "01", "title": "Buy & Sell Property", "text": "Verified houses, plots and apartments across DHA, Gulberg, Bahria and B-17, with transfer support from token to possession.", "link": "/properties" },
+    { "no": "02", "title": "Design & Construction", "text": "Grey structure, turnkey homes, renovations and commercial builds, designed, costed and supervised by our own team.", "link": "/construction" },
+    { "no": "03", "title": "Government Contracts", "text": "Civil works for public-sector departments: roads, buildings and rehabilitation, bid and delivered to specification.", "link": "/govt-projects" },
+    { "no": "04", "title": "Investment Advisory", "text": "Honest guidance on where to buy, when to hold and how to build, based on transaction data rather than hype.", "link": "/contact?interest=Buy" }
+  ]
+}

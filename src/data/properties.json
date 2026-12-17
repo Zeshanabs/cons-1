@@ -1,0 +1,677 @@
+{
+  "_note": "SAMPLE listings for layout. Each item = one property. purpose: sale | rent | new-build. price is a plain number in PKR (used by the price filter); priceLabel is what is shown. images[0] is the cover photo.",
+  "sample": true,
+  "items": [
+    {
+      "slug": "ivory-residence-dha-2",
+      "title": "The Ivory Residence",
+      "purpose": "sale",
+      "tag": "For Sale",
+      "type": "House",
+      "location": "DHA Phase 2",
+      "sector": "Sector A",
+      "size": "1 Kanal",
+      "sizeValue": 20,
+      "beds": 5,
+      "baths": 6,
+      "price": 65000000,
+      "priceLabel": "PKR 6.5 Crore",
+      "featured": true,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "The Ivory Residence, house in DHA Phase 2, Islamabad",
+      "summary": "A 1 Kanal family home in DHA Phase 2, planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 1 Kanal family home in DHA Phase 2, planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "For Sale",
+        "Type": "House",
+        "Size": "1 Kanal",
+        "Location": "Sector A, DHA Phase 2, Islamabad",
+        "Bedrooms": "5",
+        "Bathrooms": "6",
+        "Year Built": "2024",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.65 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 1.95 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 3.90 Cr"
+        }
+      ],
+      "mapQuery": "DHA Phase 2 Islamabad"
+    },
+    {
+      "slug": "cedar-court-gulberg",
+      "title": "Cedar Court Villa",
+      "purpose": "new-build",
+      "tag": "New Build",
+      "type": "House",
+      "location": "Gulberg Residencia",
+      "sector": "J Block",
+      "size": "10 Marla",
+      "sizeValue": 10,
+      "beds": 4,
+      "baths": 5,
+      "price": 42500000,
+      "priceLabel": "PKR 4.25 Crore",
+      "featured": true,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "Cedar Court Villa, house in Gulberg Residencia, Islamabad",
+      "summary": "A 10 Marla new-build family home in Gulberg Residencia, planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 10 Marla new-build family home in Gulberg Residencia, planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "New Build (For Sale)",
+        "Type": "House",
+        "Size": "10 Marla",
+        "Location": "J Block, Gulberg Residencia, Islamabad",
+        "Bedrooms": "4",
+        "Bathrooms": "5",
+        "Year Built": "2025",
+        "Possession": "On completion",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.42 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 1.27 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 2.55 Cr"
+        }
+      ],
+      "mapQuery": "Gulberg Residencia Islamabad"
+    },
+    {
+      "slug": "skyline-modern-bahria-enclave",
+      "title": "Skyline Modern",
+      "purpose": "sale",
+      "tag": "For Sale",
+      "type": "House",
+      "location": "Bahria Enclave",
+      "sector": "Sector C",
+      "size": "1 Kanal",
+      "sizeValue": 20,
+      "beds": 6,
+      "baths": 7,
+      "price": 88000000,
+      "priceLabel": "PKR 8.8 Crore",
+      "featured": true,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "Skyline Modern, house in Bahria Enclave, Islamabad",
+      "summary": "A 1 Kanal family home in Bahria Enclave, planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 1 Kanal family home in Bahria Enclave, planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "For Sale",
+        "Type": "House",
+        "Size": "1 Kanal",
+        "Location": "Sector C, Bahria Enclave, Islamabad",
+        "Bedrooms": "6",
+        "Bathrooms": "7",
+        "Year Built": "2024",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.88 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 2.64 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 5.28 Cr"
+        }
+      ],
+      "mapQuery": "Bahria Enclave Islamabad"
+    },
+    {
+      "slug": "sandstone-villa-dha-5",
+      "title": "Sandstone Villa",
+      "purpose": "sale",
+      "tag": "For Sale",
+      "type": "House",
+      "location": "DHA Phase 5",
+      "sector": "Sector F",
+      "size": "2 Kanal",
+      "sizeValue": 40,
+      "beds": 7,
+      "baths": 8,
+      "price": 145000000,
+      "priceLabel": "PKR 14.5 Crore",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "Sandstone Villa, house in DHA Phase 5, Islamabad",
+      "summary": "A 2 Kanal family home in DHA Phase 5, planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 2 Kanal family home in DHA Phase 5, planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "For Sale",
+        "Type": "House",
+        "Size": "2 Kanal",
+        "Location": "Sector F, DHA Phase 5, Islamabad",
+        "Bedrooms": "7",
+        "Bathrooms": "8",
+        "Year Built": "2023",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 1.45 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 4.35 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 8.70 Cr"
+        }
+      ],
+      "mapQuery": "DHA Phase 5 Islamabad"
+    },
+    {
+      "slug": "heritage-home-gulberg-rent",
+      "title": "Heritage Family Home",
+      "purpose": "rent",
+      "tag": "For Rent",
+      "type": "House",
+      "location": "Gulberg Residencia",
+      "sector": "E Block",
+      "size": "1 Kanal",
+      "sizeValue": 20,
+      "beds": 5,
+      "baths": 5,
+      "price": 250000,
+      "priceLabel": "PKR 2.5 Lac / month",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "Heritage Family Home, house in Gulberg Residencia, Islamabad",
+      "summary": "A 1 Kanal family home in Gulberg Residencia, planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 1 Kanal family home in Gulberg Residencia, planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "For Rent",
+        "Type": "House",
+        "Size": "1 Kanal",
+        "Location": "E Block, Gulberg Residencia, Islamabad",
+        "Bedrooms": "5",
+        "Bathrooms": "5",
+        "Year Built": "2022",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": null,
+      "rentTerms": [
+        {
+          "stage": "Advance rent",
+          "percent": null,
+          "amount": "2 months"
+        },
+        {
+          "stage": "Security deposit",
+          "percent": null,
+          "amount": "2 months (refundable)"
+        },
+        {
+          "stage": "Agreement term",
+          "percent": null,
+          "amount": "11 months, renewable"
+        }
+      ],
+      "mapQuery": "Gulberg Residencia Islamabad"
+    },
+    {
+      "slug": "courtyard-house-b17",
+      "title": "Courtyard House",
+      "purpose": "new-build",
+      "tag": "New Build",
+      "type": "House",
+      "location": "B-17 (Multi Gardens)",
+      "sector": "Block C",
+      "size": "8 Marla",
+      "sizeValue": 8,
+      "beds": 4,
+      "baths": 4,
+      "price": 24000000,
+      "priceLabel": "PKR 2.4 Crore",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "Courtyard House, house in B-17 (Multi Gardens), Islamabad",
+      "summary": "A 8 Marla new-build family home in B-17 (Multi Gardens), planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 8 Marla new-build family home in B-17 (Multi Gardens), planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "New Build (For Sale)",
+        "Type": "House",
+        "Size": "8 Marla",
+        "Location": "Block C, B-17 (Multi Gardens), Islamabad",
+        "Bedrooms": "4",
+        "Bathrooms": "4",
+        "Year Built": "2025",
+        "Possession": "On completion",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.24 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 0.72 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 1.44 Cr"
+        }
+      ],
+      "mapQuery": "B-17 (Multi Gardens) Islamabad"
+    },
+    {
+      "slug": "the-meridian-apartment",
+      "title": "The Meridian Apartment",
+      "purpose": "rent",
+      "tag": "For Rent",
+      "type": "Apartment",
+      "location": "DHA Phase 2",
+      "sector": "Giga Mall Area",
+      "size": "3 Bed · 2,100 sq ft",
+      "sizeValue": 8,
+      "beds": 3,
+      "baths": 3,
+      "price": 140000,
+      "priceLabel": "PKR 1.4 Lac / month",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "The Meridian Apartment, apartment in DHA Phase 2, Islamabad",
+      "summary": "A corner apartment with open city views, covered parking and 24/7 security, minutes from the GT Road.",
+      "description": [
+        "A corner apartment with open city views, covered parking and 24/7 security, minutes from the GT Road.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Lift & standby generator",
+        "Covered parking",
+        "Fitted kitchen",
+        "24/7 security",
+        "Gym & community hall"
+      ],
+      "specs": {
+        "Purpose": "For Rent",
+        "Type": "Apartment",
+        "Size": "3 Bed · 2,100 sq ft",
+        "Location": "Giga Mall Area, DHA Phase 2, Islamabad",
+        "Bedrooms": "3",
+        "Bathrooms": "3",
+        "Year Built": "2023",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": null,
+      "rentTerms": [
+        {
+          "stage": "Advance rent",
+          "percent": null,
+          "amount": "2 months"
+        },
+        {
+          "stage": "Security deposit",
+          "percent": null,
+          "amount": "2 months (refundable)"
+        },
+        {
+          "stage": "Agreement term",
+          "percent": null,
+          "amount": "11 months, renewable"
+        }
+      ],
+      "mapQuery": "DHA Phase 2 Islamabad"
+    },
+    {
+      "slug": "corner-plot-bahria-enclave",
+      "title": "Corner Plot: Sector H",
+      "purpose": "sale",
+      "tag": "For Sale",
+      "type": "Plot",
+      "location": "Bahria Enclave",
+      "sector": "Sector H",
+      "size": "1 Kanal",
+      "sizeValue": 20,
+      "beds": 0,
+      "baths": 0,
+      "price": 21000000,
+      "priceLabel": "PKR 2.1 Crore",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1592595896551-12b371d546d5?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "Corner Plot: Sector H, plot in Bahria Enclave, Islamabad",
+      "summary": "A possession-ready corner plot on a 60 ft road, close to the park and main boulevard. Ideal for a custom build.",
+      "description": [
+        "A possession-ready corner plot on a 60 ft road, close to the park and main boulevard. Ideal for a custom build.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Corner, 60 ft road",
+        "Possession & utility charges paid",
+        "Near park & mosque",
+        "Ready for construction"
+      ],
+      "specs": {
+        "Purpose": "For Sale",
+        "Type": "Plot",
+        "Size": "1 Kanal",
+        "Location": "Sector H, Bahria Enclave, Islamabad",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.21 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 0.63 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 1.26 Cr"
+        }
+      ],
+      "mapQuery": "Bahria Enclave Islamabad"
+    },
+    {
+      "slug": "gt-road-commercial-dha-2",
+      "title": "GT Road Commercial Floor",
+      "purpose": "sale",
+      "tag": "For Sale",
+      "type": "Commercial",
+      "location": "DHA Phase 2",
+      "sector": "Main GT Road",
+      "size": "8 Marla",
+      "sizeValue": 8,
+      "beds": 0,
+      "baths": 2,
+      "price": 58000000,
+      "priceLabel": "PKR 5.8 Crore",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "GT Road Commercial Floor, commercial in DHA Phase 2, Islamabad",
+      "summary": "A ground-floor commercial unit on the GT Road frontage with high footfall, ideal for a showroom, bank or flagship store.",
+      "description": [
+        "A ground-floor commercial unit on the GT Road frontage with high footfall, ideal for a showroom, bank or flagship store.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Main road frontage",
+        "Double-height glazing",
+        "Backup power",
+        "Dedicated parking"
+      ],
+      "specs": {
+        "Purpose": "For Sale",
+        "Type": "Commercial",
+        "Size": "8 Marla",
+        "Location": "Main GT Road, DHA Phase 2, Islamabad",
+        "Bathrooms": "2",
+        "Year Built": "2024",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.58 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 1.74 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 3.48 Cr"
+        }
+      ],
+      "mapQuery": "DHA Phase 2 Islamabad"
+    },
+    {
+      "slug": "white-oak-residence-b17",
+      "title": "White Oak Residence",
+      "purpose": "sale",
+      "tag": "For Sale",
+      "type": "House",
+      "location": "B-17 (Multi Gardens)",
+      "sector": "Block F",
+      "size": "5 Marla",
+      "sizeValue": 5,
+      "beds": 3,
+      "baths": 4,
+      "price": 9500000,
+      "priceLabel": "PKR 95 Lac",
+      "featured": false,
+      "verified": true,
+      "images": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70",
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1600&q=70"
+      ],
+      "alt": "White Oak Residence, house in B-17 (Multi Gardens), Islamabad",
+      "summary": "A 5 Marla family home in B-17 (Multi Gardens), planned around light, privacy and generous entertaining space.",
+      "description": [
+        "A 5 Marla family home in B-17 (Multi Gardens), planned around light, privacy and generous entertaining space.",
+        "Every listing we market is checked against the society's records before it is published. Documents, dues and NOC status are confirmed, and our team walks you through each stage from token to transfer.",
+        "Details on this page are SAMPLE content for layout. Replace with the real listing details in src/data/properties.json."
+      ],
+      "features": [
+        "Double-height lounge",
+        "Imported kitchen with island",
+        "Servant quarter",
+        "Car porch for 2–3 cars",
+        "Solar-ready roof",
+        "Gas, water & electricity connected"
+      ],
+      "specs": {
+        "Purpose": "For Sale",
+        "Type": "House",
+        "Size": "5 Marla",
+        "Location": "Block F, B-17 (Multi Gardens), Islamabad",
+        "Bedrooms": "3",
+        "Bathrooms": "4",
+        "Year Built": "2025",
+        "Possession": "Immediate",
+        "Title": "Verified ✓"
+      },
+      "paymentPlan": [
+        {
+          "stage": "Booking / Token",
+          "percent": 10,
+          "amount": "PKR 0.10 Cr"
+        },
+        {
+          "stage": "Agreement to Sell (within 30 days)",
+          "percent": 30,
+          "amount": "PKR 0.28 Cr"
+        },
+        {
+          "stage": "Transfer & Possession",
+          "percent": 60,
+          "amount": "PKR 0.57 Cr"
+        }
+      ],
+      "mapQuery": "B-17 (Multi Gardens) Islamabad"
+    }
+  ]
+}
